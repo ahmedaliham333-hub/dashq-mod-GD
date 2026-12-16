@@ -1,0 +1,9 @@
+{
+  "geode": "5.11.2",
+  "gd": { "win": "2.2081", "android": "2.2081" },
+  "id": "player.dashq",
+  "name": "Dash Q AI",
+  "version": "v1.0.0",
+  "developer": "player",
+  "description": "A Q-learning AI that learns to play levels."
+}
